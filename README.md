@@ -1,41 +1,88 @@
-# mis561-portfolio
-A portfolio of projects from my Data Visualization course. This portfolio includes assignments completed using Excel, Tableau, Power BI through DataCamp, Adobe Express, and various AI tools.
+# Bader Ben Naji | Analytics Portfolio
 
-1. **Initial E-Commerce Profitability Analysis:** Which product subcategory should Southwest Office Solutions prioritize for a margin-recovery plan? Link to [Tableau Workbook ](https://public.tableau.com/views/MIS561AdvancinginExcelandTableau-Pt_1/ExploratoryDash?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link). If I were doing this again, I would spend more time exploring different chart types before deciding on the final visual.
+## About Me
 
-2. **Account Profitability and Service Tiers:** Where is Southwest Office Solutions losing the most money on its customer accounts, and which change to service tiers, service costs, or discounting should Marcus Reyes prioritize for FY2026? Link to [Tableau Workbook](https://public.tableau.com/views/MIS561AdvancinginExcelandTableau-Pt_2_17900420036660/AccountPortfolioDashboard?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link). If I were doing this again, I would build the chart at its final dashboard size from the start to avoid readability and scrolling issues later.
-   
-3. **Introduction to Power BI**, completed September 27, 2026. [Link to Tableau Story](https://public.tableau.com/views/PowerBITrainingCertifications_17906314922540/PowerBIStory?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link). In my Initial E-Commerce Profitability Analysis, I used XLOOKUP formulas in Excel to bring product categories and subcategories into the order data using the Unique Order ID. Power BI can automatically detect relationships between imported tables, allowing you to analyze related fields together without creating separate lookup columns. For Southwest's recurring profitability reports, I would choose Power BI because maintaining the relationship in one place reduces duplicate data and the risk of inconsistent lookup formulas. I would still verify the matching keys and check unmatched records before trusting the results
+I am a Master of Science in Management Information Systems student at the University of Arizona with interests in business intelligence, data analytics, data visualization, and artificial intelligence. My work focuses on transforming complex data into clear insights and actionable business recommendations.
 
-4. **Introduction to DAX in Power BI**, completed October 6, 2026. [Link to Tableau Story](https://public.tableau.com/shared/SF5HHFZTD?:display_count=n&:origin=viz_share_link). In my Account Profitability and Service Tiers analysis, I calculated net contribution per account by totaling each customer’s profit and subtracting the cost to serve for that customer’s service tier. I would build this as a measure in Power BI because the result should recalculate when the report is filtered by customer, service tier, or other report selections. A measure is more appropriate than a calculated column because net contribution is an account-level result that should respond to filter context rather than remain fixed on each transaction row. Keeping the calculation in the data model would let Marcus compare account profitability dynamically during a meeting without asking for separate calculations for every view.
+[Tableau Public](https://public.tableau.com/app/profile/bader.ben.naji/vizzes) | [LinkedIn](https://www.linkedin.com/in/baderbennaji/)
 
-5. **Data Visualization in Power BI**, completed October 11, 2026. [Link to Tableau Story](https://public.tableau.com/views/PowerBITrainingCertifications_17906314922540/PowerBIStory?:language=en-US&publish=yes&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link). After completing the three Power BI courses, I am ready to begin contributing to Southwest’s BI work by connecting business questions to reliable calculations and clear visuals. In my Initial E-Commerce Profitability Analysis, I used Excel XLOOKUP formulas to add product categories and subcategories to order data. I would rebuild the profitability view as a Power BI matrix with conditional formatting to highlight negative profit, retain the amounts, and include a color key so Anita can quickly identify losses. In my Account Profitability and Service Tiers analysis, I calculated each account’s net contribution by totaling its profit and subtracting its service-tier cost. I would implement this as a DAX measure so Marcus could compare accounts under different customer and service-tier selections.
+## Featured Work
 
-   I would use Excel for quick calculations and checking results, Tableau when a tailored visual story is the main deliverable, and Power BI for recurring reports requiring related tables, reusable measures, and interactive filtering. For live presentations, I would extract the key finding into an ordered horizontal bar chart with a zero baseline and remove unnecessary borders. One gap is that I have not used Power BI Desktop with real business data. I plan to practice in Desktop with a public business dataset and compare results with Excel across several filter selections.
+### Prioritize [subcategory] for margin recovery
 
-6. **Card Portfolio Review – Contactless Readiness:** Which non-contactless cards should Bear Down Bank replace early, how many cards should be included, and what will it cost? [Tableau workbook](https://public.tableau.com/views/CardPortfolioReviewContactlessReadiness_17921122524620/ExploratoryDashboard?:language=en-US&publish=yes&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link). Next time, I would compare alternative expiration cutoffs to make the trade-off between replacement cost and customer waiting time clearer.
+**Client:** Southwest Office Solutions
 
-7. **Card Growth Analysis – Wildcat Rewards Offer:** Which customer group should Bear Down Bank prioritize for the first Wildcat Rewards pilot mailing, and how many customers qualify under the approved eligibility requirements? [Tableau workbook](
-https://public.tableau.com/views/CardGrowthAnalysisWildcatRewardsOffer_17930725278220/ExploratoryDashboard?:language=en-US&publish=yes&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link
-). If I were doing this again, I would expand the analysis beyond individual states by comparing customer groups based on both state and generation to determine whether a more targeted group offers a higher concentration of eligible customers while maintaining a sufficient customer base.
+**For:** [Decision maker's title]
 
+**Decision:** Which product subcategory should be prioritized for a margin-recovery plan?
 
-8. **Data Storytelling with Adobe Express**, completed November 2, 2026.
- Work sample for Renee Castillo, Director of Card Operations at Bear Down Bank: approve $3,520 to replace 440 non-contactless cards early while allowing the remaining 1,253 cards to follow their routine replacement schedule.
- [Infographic PDF](https://github.com/badermbennaji/mis561-portfolio/blob/main/adobe/MIS%20561_bennaji_data%20storytelling.pdf) | [Adobe Express Infographic](https://new.express.adobe.com/publishedV2/urn:aaid:sc:US:66350f8f-6c72-5023-b816-96290db25b57?promoid=Y69SGM5H&sdid=C4SZ2FYJ&mv=other)
+**Recommendation:** [Insert verified recommendation and supporting figures following refinement.]
 
-   **Design Justification:**  I chose two vertically stacked horizontal bar charts instead of the side-by-side layout I considered, allowing Renee to first distinguish the 440 early replacements from the 1,253 routine replacements and then see the cost breakdown by card type. I used teal for early replacements and gray for routine replacements, with direct labels to make the distinction clear without relying on color alone. I removed the numerical x-axis from the replacement-timing chart because the bars already display exact counts, reducing unnecessary clutter.
-   
-   **AI Use Disclosure:** I used ChatGPT Sol 6.1 to brainstorm design ideas, improve the visual presentation, and assist with navigating Tableau and Adobe Express. The final design decisions and recommendations were my own.
+**Built with:** Tableau and Microsoft Excel
 
-9. **Product Pitch with Generative AI in Adobe Express**, November 16, 2026. Pitch to Renee Castillo, Director of Card Operations at Bear Down Bank: approve a four-week engagement to validate the 440 early-replacement candidates and develop a phased rollout plan. [Pitch Deck PDF](https://github.com/badermbennaji/mis561-portfolio/blob/main/adobe/bennaji-product-pitch.pdf) | [Adobe Express Presentation](https://new.express.adobe.com/publishedV2/urn:aaid:sc:US:0a66a532-54bc-5688-a458-b87d8e1ee74f?promoid=Y69SGM5H&sdid=C4SZ2FYJ&mv=other)
+[View interactive Tableau dashboard](https://public.tableau.com/views/MIS561AdvancinginExcelandTableau-Pt_1/ExploratoryDash)
 
-   **Toughest Objection:** Why hire Ben Naji Consulting if the initial analysis is already complete? Slide 6 explains that the engagement will verify current card records and replacement costs and turn the initial findings into a rollout plan before the bank commits implementation funds.
+### Replace 440 non-contactless cards early with a $3,520 budget
 
-   **AI Use Disclosure:** I used ChatGPT Sol 6.1 on November 16, 2026 to brainstorm ideas, refine my approach, and review the pitch. The final decisions and recommendations were my own.
+**Client:** Bear Down Bank
 
+**For:** Renee Castillo, Director of Card Operations
 
+**Decision:** Which non-contactless cards should be replaced early, and what will the replacement cost?
 
-   Training Completed: November 15, 2026
+**Recommendation:** Approve $3,520 to replace 440 non-contactless cards early while allowing the remaining 1,253 cards to follow their routine replacement schedule.
 
+**Built with:** Tableau and Microsoft Excel
 
+[View interactive Tableau dashboard](https://public.tableau.com/views/CardPortfolioReviewContactlessReadiness_17921122524620/ExploratoryDashboard)
+
+### Target [customer group] for the Wildcat Rewards pilot
+
+**Client:** Bear Down Bank
+
+**For:** [Decision maker's title]
+
+**Decision:** Which customer group should receive the first Wildcat Rewards pilot mailing?
+
+**Recommendation:** [Insert verified customer segment, qualifying customer count and supporting figures following refinement.]
+
+**Built with:** Tableau and Microsoft Excel
+
+[View interactive Tableau dashboard](https://public.tableau.com/views/CardGrowthAnalysisWildcatRewardsOffer_17930725278220/ExploratoryDashboard)
+
+## More Work
+
+- **Account Profitability and Service Tiers:** An analysis of customer account profitability, service costs, and opportunities to improve net contribution at Southwest Office Solutions. [View dashboard](https://public.tableau.com/views/MIS561AdvancinginExcelandTableau-Pt_2_17900420036660/AccountPortfolioDashboard)
+- **Data Storytelling with Adobe Express:** An executive infographic communicating Bear Down Bank's early card-replacement recommendation. [View infographic PDF](./adobe/MIS%20561_bennaji_data%20storytelling.pdf) | [Adobe Express](https://new.express.adobe.com/publishedV2/urn:aaid:sc:US:66350f8f-6c72-5023-b816-96290db25b57)
+- **Ben Naji Consulting — Product Pitch:** A proposed four-week consulting engagement to validate replacement candidates and develop a phased implementation plan. [View pitch deck](./adobe/bennaji-product-pitch.pdf) | [Adobe Express](https://new.express.adobe.com/publishedV2/urn:aaid:sc:US:0a66a532-54bc-5688-a458-b87d8e1ee74f)
+
+## Training and Credentials
+
+### Microsoft Power BI — DataCamp
+
+- Introduction to Power BI — September 27, 2026
+- Introduction to DAX in Power BI — October 6, 2026
+- Data Visualization in Power BI — October 11, 2026
+
+These courses developed my understanding of data relationships, reusable measures, filter context, and interactive business reporting.
+
+[View Power BI certificates](./power-bi) | [View Tableau training story](https://public.tableau.com/views/PowerBITrainingCertifications_17906314922540/PowerBIStory)
+
+### Adobe Express
+
+- Data Storytelling with Adobe Express — November 2, 2026
+- Product Pitch with Generative AI in Adobe Express — November 16, 2026
+
+[View Adobe Express work](./adobe)
+
+### Artificial Intelligence
+
+- AI Fluency: Framework & Foundations — Anthropic
+
+[View AI credentials](./ai)
+
+## How I Use AI
+
+I use generative AI to brainstorm analytical approaches, evaluate visualization designs, identify potential improvements, and refine how I communicate findings. I critically evaluate AI-generated suggestions and independently verify calculations and recommendations against the underlying data. I remain responsible for the accuracy, interpretation, and final design of my work.
+
+[Explore my AI-related work](./ai)
