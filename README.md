@@ -4,7 +4,9 @@
 
 I am a Master of Science in Management Information Systems student at the University of Arizona with interests in business intelligence, data analytics, data visualization, and artificial intelligence. My work focuses on transforming complex data into clear insights and actionable business recommendations.
 
-[Tableau Public](https://public.tableau.com/app/profile/badermbennaji) | [LinkedIn](www.linkedin.com/in/baderbennaji)
+[Tableau Public](https://public.tableau.com/app/profile/badermbennaji) | [LinkedIn](www.linkedin.com/in/baderbennaji
+
+)
 
 ## Featured Work
 
