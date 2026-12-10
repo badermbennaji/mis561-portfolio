@@ -38,19 +38,6 @@ I am a Master of Science in Management Information Systems student at the Univer
 
 [View the interactive dashboard on Tableau Public](https://public.tableau.com/views/CardGrowthAnalysisWildcatRewardsOffer_17930725278220/ExploratoryDashboard)
 
-### Target [customer group] for the Wildcat Rewards pilot
-
-**Client:** Bear Down Bank
-
-**For:** [Decision maker's title]
-
-**Decision:** Which customer group should receive the first Wildcat Rewards pilot mailing?
-
-**Recommendation:** [Insert verified customer segment, qualifying customer count and supporting figures following refinement.]
-
-**Built with:** Tableau and Microsoft Excel
-
-[View interactive Tableau dashboard](https://public.tableau.com/views/CardGrowthAnalysisWildcatRewardsOffer_17930725278220/ExploratoryDashboard)
 
 ## More Work
 
