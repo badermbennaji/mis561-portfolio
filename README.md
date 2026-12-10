@@ -40,7 +40,6 @@ I am a Master of Science in Management Information Systems student at the Univer
 
 ## More Work
 
-- **Account Profitability and Service Tiers:** An analysis of customer account profitability, service costs, and opportunities to improve net contribution at Southwest Office Solutions. [View dashboard](https://public.tableau.com/views/MIS561AdvancinginExcelandTableau-Pt_2_17900420036660/AccountPortfolioDashboard)
 - **Data Storytelling with Adobe Express:** An executive infographic communicating Bear Down Bank's early card-replacement recommendation. [View infographic PDF](https://github.com/badermbennaji/mis561-portfolio/blob/main/adobe/MIS%20561_bennaji_data%20storytelling.pdf) | [Adobe Express](https://new.express.adobe.com/publishedV2/urn:aaid:sc:US:66350f8f-6c72-5023-b816-96290db25b57)
 - **Ben Naji Consulting — Product Pitch:** A proposed four-week consulting engagement to validate replacement candidates and develop a phased implementation plan. [View pitch deck](https://github.com/badermbennaji/mis561-portfolio/blob/main/adobe/bennaji-product-pitch.pdf) | [Adobe Express](https://new.express.adobe.com/publishedV2/urn:aaid:sc:US:0a66a532-54bc-5688-a458-b87d8e1ee74f)
 
@@ -54,7 +53,7 @@ I am a Master of Science in Management Information Systems student at the Univer
 
 These courses developed my understanding of data relationships, reusable measures, filter context, and interactive business reporting.
 
-[View Power BI certificates](https://github.com/badermbennaji/mis561-portfolio/tree/main/power-bi) | [View Tableau training story](https://public.tableau.com/views/PowerBITrainingCertifications_17906314922540/PowerBIStory)
+[View Power BI certificates](https://github.com/badermbennaji/mis561-portfolio/tree/main/power-bi) | [View Power BI – Business Analytics & Reporting story](https://public.tableau.com/app/profile/badermbennaji/viz/PowerBITrainingCertifications1/PowerBIStory)
 
 ### Adobe Express
 
