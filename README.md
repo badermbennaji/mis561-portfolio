@@ -74,4 +74,3 @@ These courses developed my understanding of data relationships, reusable measure
 
 I use generative AI to brainstorm analytical approaches, evaluate visualization designs, identify potential improvements, and refine how I communicate findings. I critically evaluate AI-generated suggestions and independently verify calculations and recommendations against the underlying data. I remain responsible for the accuracy, interpretation, and final design of my work.
 
-[Explore my AI-related work](./ai)
