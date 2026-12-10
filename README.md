@@ -8,33 +8,35 @@ I am a Master of Science in Management Information Systems student at the Univer
 
 ## Featured Work
 
-### Prioritize [subcategory] for margin recovery
+### Replace 440 non-contactless cards early for $3,520
 
-**Client:** Southwest Office Solutions
+**Client:** Bear Down Bank · **For:** Renee Castillo, Director of Card Operations · **Decision:** Which non-contactless cards should be replaced early?
 
-**For:** [Decision maker's title]
+**Recommendation:** Approve $3,520 to replace 440 non-contactless cards with more than six months remaining, while allowing the remaining 1,253 non-contactless cards to follow their routine replacement schedule.
 
-**Decision:** Which product subcategory should be prioritized for a margin-recovery plan?
+**Built with:** Tableau, data relationships, calculated fields, navigation buttons, and Excel.
 
-**Recommendation:** [Insert verified recommendation and supporting figures following refinement.]
+[View the interactive dashboard on Tableau Public](https://public.tableau.com/views/CardPortfolioReviewContactlessReadiness_17921122524620/ExploratoryDashboard)
 
-**Built with:** Tableau and Microsoft Excel
+### Prioritize Tables for margin recovery: -8.5% profit margin
 
-[View interactive Tableau dashboard](https://public.tableau.com/views/MIS561AdvancinginExcelandTableau-Pt_1/ExploratoryDash)
+**Client:** Southwest Office Solutions · **For:** Anita Reyes, VP of Merchandising · **Decision:** Which product subcategory should receive a margin-recovery plan?
 
-### Replace 440 non-contactless cards early with a $3,520 budget
+**Recommendation:** Prioritize Tables for margin recovery because they have the lowest profit margin at -8.5%, generating approximately $16,937 in losses.
 
-**Client:** Bear Down Bank
+**Built with:** Tableau, calculated fields, interactive filters, and Excel.
 
-**For:** Renee Castillo, Director of Card Operations
+[View the interactive dashboard on Tableau Public](https://public.tableau.com/views/MIS561AdvancinginExcelandTableau-Pt_1/ExploratoryDash)
 
-**Decision:** Which non-contactless cards should be replaced early, and what will the replacement cost?
+### Target Texas for the Wildcat Rewards pilot: 68 eligible customers
 
-**Recommendation:** Approve $3,520 to replace 440 non-contactless cards early while allowing the remaining 1,253 cards to follow their routine replacement schedule.
+**Client:** Bear Down Bank · **For:** Jordan Ellis, VP of Card Growth · **Decision:** Which customer group should receive the first Wildcat Rewards pilot mailing?
 
-**Built with:** Tableau and Microsoft Excel
+**Recommendation:** Prioritize Texas, where 68 of 159 customers (42.8%) meet the approved eligibility requirements. This is more than twice the overall eligibility rate of 20.4%.
 
-[View interactive Tableau dashboard](https://public.tableau.com/views/CardPortfolioReviewContactlessReadiness_17921122524620/ExploratoryDashboard)
+**Built with:** Tableau, FIXED LOD calculations, parameters, data relationships, navigation buttons, and Excel.
+
+[View the interactive dashboard on Tableau Public](https://public.tableau.com/views/CardGrowthAnalysisWildcatRewardsOffer_17930725278220/ExploratoryDashboard)
 
 ### Target [customer group] for the Wildcat Rewards pilot
 
